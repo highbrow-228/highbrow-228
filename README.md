@@ -6,6 +6,7 @@ I build production LLM systems: RAG pipelines, agentic workflows on LangGraph an
 
 ## Featured projects
 
+- **[zerofiction](https://github.com/highbrow-228/zerofiction)**: agents for financial reports that answer with the source pages and refuse when the reports have no answer. At the same amount of text it ranks useful chunks clearly higher than my published contextual retrieval (context precision 0.685 vs 0.405, p < 0.001). In progress: checking every figure against its page
 - **[contextual-retrieval-rag](https://github.com/highbrow-228/contextual-retrieval-rag)**: code for my paper on enhanced contextual retrieval. +35% context recall and +38% context precision over a baseline RAG on FinanceBench (RAGAS)
 - **[grounded-rag](https://github.com/highbrow-228/grounded-rag)**: a knowledge-base consultant API that answers only from its sources, with confidence scoring, explicit fallback reasons and per-request tracing
 
