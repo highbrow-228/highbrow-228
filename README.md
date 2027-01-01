@@ -1,6 +1,6 @@
 # Sviatoslav Krushelnytskyi
 
-**Senior AI Engineer** · LLM agents, RAG and LLM evaluation · Python · Based in Spain
+**AI Engineer** · LLM agents, RAG and LLM evaluation · Python · Based in Spain
 
 I build production LLM systems: RAG pipelines, agentic workflows on LangGraph and MCP, and the evaluation and guardrail layers that keep them reliable in regulated domains such as banking, fintech and healthtech.
 
@@ -33,11 +33,3 @@ Ukrainian (native) · English (B2, upper-intermediate) · Polish (A2)
 <a href="https://t.me/sviatoslav2002" target="blank"><img align="center" src="https://cdn.simpleicons.org/telegram/26A5E4" alt="sviatoslav2002" height="30" width="40" /></a>
 <a href="mailto:sviatoslav.kru@gmail.com"><img align="center" src="https://cdn.simpleicons.org/gmail/EA4335" alt="Email" height="30" width="40" /></a>
 </p>
-
-## GitHub stats
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=highbrow-228&show_icons=true&locale=en&layout=compact" alt="highbrow-228 top languages" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=highbrow-228&show_icons=true&locale=en" alt="highbrow-228 GitHub stats" /></p>
-
-<p><img align="center" src="https://streak-stats.demolab.com/?user=highbrow-228" alt="highbrow-228 GitHub streak" /></p>
